@@ -1,13 +1,12 @@
 handle,reden,fragment
 vezels,sectie over Orangefits winkel,"Vezels kopen? We verzenden Orangefit® Vezels vanaf 50 euro gratis naar elk adres in Nederland, België en Duitsland. Met de combinatie van psyllium en glucomannan voeg je eenvoudig extra vezels toe aan"
-creatine,sectie over Orangefits winkel,Creatine kopen? Bestel je op een werkdag vóór 22.00 uur? Dan heb je je creatine de volgende dag al in huis. Niet tevreden? Geen stress. Dan krijg je gewoon je geld terug. Orangefitters geven ons een 4
-creatine,prijs van Orangefit,"100 servings / €0,15 per dag"
+creatine,sectie over Orangefits winkel,Creatine kopen? Bestel je op een werkdag vóór 22.00 uur? Dan heb je je creatine de volgende dag al in huis. Niet tevreden? Geen stress. Dan krijg je gewoon je geld terug.
+creatine,prijs van Orangefit,"100 porties / €0,15 per dag"
 creatine,FAQ over Orangefits winkel,Hebben jullie ook abonnementen?
 protein-overnight-oats,sectie over Orangefits winkel,"Overnight Oats kopen? We verzenden Orangefit ® Overnight Oats vanaf 50 euro gratis naar elk adres in Nederland, België en Duitsland. Toch niet tevreden? Geen stress. Dan krijg je gewoon je geld terug."
 hydrate,sectie over Orangefits winkel,"Probeer de Hydrate! Op werkdagen voor 22.00 uur besteld is morgen al in huis. Niet tevreden? Geen stress, dan krijg je gewoon je geld terug. Vragen? Onze klantenservice helpt je graag!"
 hydrate,FAQ over Orangefits winkel,Hebben jullie abonnementen?
-collageen,sjabloon met reviewtelling,"Met {amount} reviews & een Trustpilot-score van {score} is Orangefit® Collageen dé favoriet voor natuurlijke ondersteuning van je huid, haar en nagels van blije Orangefitters."
-collageen,sectie over Orangefits winkel,"Orangefit® Collageen kopen? We verzenden Orangefit® Collageen vanaf 50 euro gratis naar elk adres in Nederland. Orangefitters beoordelen ons gezamenlijk met een 4,8 uit 5 op Trustpilot. Toch niet tevr"
+collageen,sectie over Orangefits winkel,Orangefit® Collageen kopen? We verzenden Orangefit® Collageen vanaf 50 euro gratis naar elk adres in Nederland. Orangefitters beoordelen ons gezamenlijk met een {score} uit 5 op Trustpilot. Toch niet 
 collageen,contact of site van Orangefit,Bekijk ook onze andere vitamine supplementen .
 collageen,FAQ over Orangefits winkel,Hebben jullie abonnementen?
 diet-bar,Orangefits klantgemeenschap,De Orangefit® Diet Bar is de vertrouwde maaltijdreep van Orangefitters.
@@ -16,17 +15,15 @@ diet-bar,kruisverkoop,Probeer dan een van onze eiwitrepen .
 diet-bar,winkelactie van Orangefit,Dan is ons voedingsadvies wellicht iets voor jou.
 diet-bar,winkelactie van Orangefit,Met het Afslankpakket maken we een persoonlijk voedingsschema voor je en ontvang je Orangefit Diet ® shakes plus een shaker.
 diet-bar,FAQ over Orangefits winkel,Bieden jullie ook begeleiding of voedingsadvies?
-protein-bar,sjabloon met reviewtelling,Met {amount} reviews & een Trustpilot-score van {score} is Orangefit® Protein Bar de vertrouwde eiwitrijke snack van blije Orangefitters.
 protein-bar,sectie over Orangefits winkel,"Probeer onze Vegan Protein Bar nu! We verzenden onze Orangefit ® Protein Bar vanaf 50 euro gratis naar elk adres in Nederland, België en Duitsland. Toch niet tevreden over onze vegan proteïne reep? Da"
 clear-protein,sjabloon met reviewtelling,Met {amount} reviews & een Trustpilot-score van {score} is Orangefit® Clear Protein de favoriete frisse proteïne drink van blije Orangefitters.
 clear-protein,FAQ over Orangefits winkel,Hebben jullie abonnementen?
 greens,garantie van Orangefit,Toch niet tevreden?
 greens,kruisverkoop,Probeer dan onze Vegan Protein .
 greens,FAQ over Orangefits winkel,Hebben jullie abonnementen?
-protein-blend,Orangefits klantgemeenschap,Onze Blend is voor de Orangefitter die zijn herstel en spieropbouw wil versnellen.
 protein-blend,winkelactie van Orangefit,Persoonlijk voedingsadvies
-protein-blend,winkelactie van Orangefit,Bestel twee zakken Orangefit ® Blend en krijg gratis toegang tot ons voedingsadvies.
-protein-blend,winkelactie van Orangefit,De experts van Orangefit ® creëren voor jou een op maat gemaakt voedingsadvies gebaseerd op je voorkeuren en leefstijl.
+protein-blend,winkelactie van Orangefit,Bestel twee zakken Orangefit® Blend en krijg gratis toegang tot ons voedingsadvies.
+protein-blend,winkelactie van Orangefit,De experts van Orangefit® creëren voor jou een op maat gemaakt voedingsadvies gebaseerd op je voorkeuren en leefstijl.
 protein-blend,winkelactie van Orangefit,Wil je graag een voedingsschema dat 100% plantaardig of vegetarisch is?
 protein-blend,FAQ over Orangefits winkel,Hebben jullie abonnementen?
 vitamine-d3,sectie over Orangefits winkel,"Vegan vitamine D3 kopen Maak je dagelijkse routine compleet met onze plantaardige Vitamine D3. Op werkdagen vóór 22.00 uur besteld, morgen in huis. Niet tevreden? Dan krijg je gewoon je geld terug."
